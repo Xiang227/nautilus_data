@@ -1,0 +1,7 @@
+﻿.venv310/
+download/
+catalog/
+*.parquet
+*.csv
+*.dll
+*.pyd
